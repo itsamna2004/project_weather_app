@@ -1,0 +1,11 @@
+# Ignore environment and cache files
+.env
+_pycache_/
+*.pyc
+
+# Ignore local data history
+weather_history.json
+
+# Ignore virtual environment folders (agar ho)
+venv/
+env/
